@@ -1,0 +1,54 @@
+Mini Project Proposal: AI-Based Real-Time Interview Emotion & Confidence Analyzer
+1. Problem Statement
+
+In online interviews and virtual hiring processes, recruiters often struggle to accurately assess a candidate’s confidence, emotional state, and engagement level. Traditional evaluation methods rely heavily on subjective judgment, which can lead to bias or misinterpretation. There is a need for an intelligent system that can assist in analyzing candidate behavior objectively using AI.
+
+2. Objective
+
+To develop an AI-powered system that analyzes facial expressions, voice tone, and speech patterns during interviews to estimate:
+
+Confidence level
+Emotional state (e.g., nervous, calm, stressed)
+Engagement level
+
+3. Dataset
+
+The system will use a combination of publicly available datasets:
+
+Facial Emotion Recognition Dataset (FER-2013) – for training facial expression models
+RAVDESS (Ryerson Audio-Visual Database of Emotional Speech and Song) – for voice emotion detection
+Custom dataset (optional) – short recorded mock interview videos for testing
+
+4. Algorithm / Methodology
+
+The project will combine multiple AI techniques:
+
+Computer Vision (CNN - Convolutional Neural Networks)
+Detect facial expressions from video frames
+Classify emotions (happy, sad, fear, neutral, etc.)
+Speech Processing (RNN / LSTM or Transformer-based models)
+Analyze voice tone, pitch, and pauses
+Detect emotional cues in speech
+Natural Language Processing (NLP)
+Analyze spoken text for confidence indicators (e.g., filler words, hesitation)
+Multimodal Fusion
+Combine outputs from video, audio, and text models
+Generate a final confidence/emotion score
+
+5. Expected Output
+Real-time or recorded interview analysis dashboard
+Confidence score (0–100%)
+Emotion timeline graph during the interview
+Feedback summary such as:
+“Candidate showed signs of nervousness at the beginning”
+“Confidence improved over time”
+
+6. Applications
+Recruitment and HR screening tools
+Mock interview preparation platforms
+Online learning and soft skill development
+
+7. Future Scope
+Bias reduction using fairness-aware AI
+Integration with video conferencing tools
+Personalized feedback recommendations for candidates
